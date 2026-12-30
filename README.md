@@ -22,8 +22,7 @@ I'm currently a Software Engineer at **PitchPro**, building AI tools. I've also 
 
 My interests combine full-stack development, backend architecture, and AI-powered applications. I'm focused on growing into agentic AI engineering and looking for a **remote** role where I can continue learning and building impactful software.
 
-📍 Kuala Lumpur, Malaysia · 🕒 Malaysia Time (UTC+8) · 🗣️ Arabic (native), English (fluent)
-
+📍 Kuala Lumpur, Malaysia · 🕒 Malaysia Time (UTC+8) · 🗣️ Arabic (native), English (fluent)  
 🎓 B.Sc. Computer Science (Software Engineering), UTM–MJIIT
 
 <picture>
@@ -175,24 +174,14 @@ The application demonstrates simulated QR-based room recognition, interactive in
 
 ## GitHub at a glance
 
-<p align="center">
-  <a href="https://github.com/devMo76/elam-repo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=devMo76&repo=elam-repo&theme=tokyonight&hide_border=true" alt="Elam LMS" /></a>
-  <a href="https://github.com/devMo76/Technical-Support-Assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=devMo76&repo=Technical-Support-Assistant&theme=tokyonight&hide_border=true" alt="AI Technical Support Assistant" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/devMo76/DHL_Automation_Project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=devMo76&repo=DHL_Automation_Project&theme=tokyonight&hide_border=true" alt="DHL" /></a>
-  <a href="https://github.com/devMo76/UTM-Room-Reservation-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=devMo76&repo=UTM-Room-Reservation-System&theme=tokyonight&hide_border=true" alt="UTM" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/devMo76/Chocolux-Website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=devMo76&repo=Chocolux-Website&theme=tokyonight&hide_border=true" alt="ChocoLuxe" /></a>
-  <a href="https://github.com/devMo76/GREatTour-AQUArIUM-Based-Ubiquitous-Tour-Guide-HCI-Prototype"><img src="https://github-readme-stats.vercel.app/api/pin/?username=devMo76&repo=GREatTour-AQUArIUM-Based-Ubiquitous-Tour-Guide-HCI-Prototype&theme=tokyonight&hide_border=true" alt="GREatTour" /></a>
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devMo76&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+| Project | Technologies | Links |
+|---|---|---|
+| 🎓 **Elam LMS** | Next.js, TypeScript, Supabase, PostgreSQL | [Website](https://elamedu.com/) · [Repo](https://github.com/devMo76/elam-repo) |
+| 🤖 **AI Technical Support Assistant** | Python, FastAPI, Claude API, RAG | [Demo](https://technical-support-assistant.vercel.app/) · [Repo](https://github.com/devMo76/Technical-Support-Assistant) |
+| 📚 **DHL Knowledge Base Automation** | Next.js, TypeScript, Supabase, UiPath | [Repo](https://github.com/devMo76/DHL_Automation_Project) |
+| 🏫 **UTM Room Reservation System** | PHP, MySQL, JavaScript | [Repo](https://github.com/devMo76/UTM-Room-Reservation-System) |
+| 🍫 **ChocoLuxe** | Java, Spring MVC, MySQL | [Repo](https://github.com/devMo76/Chocolux-Website) |
+| 🗺️ **GREatTour** | Next.js, React, TypeScript | [Repo](https://github.com/devMo76/GREatTour-AQUArIUM-Based-Ubiquitous-Tour-Guide-HCI-Prototype) |
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=devMo76&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" width="100%" />
@@ -225,10 +214,9 @@ The application demonstrates simulated QR-based room recognition, interactive in
 
 I'm open to remote software engineering roles and small freelance projects.
 
-📧 mohamed.elmashharawi@gmail.com
-
-💼 [LinkedIn](https://www.linkedin.com/in/mohamed-elmashharawi-9a83b0363)
-
+📧 mohamed.elmashharawi@gmail.com  
+💼 [LinkedIn](https://www.linkedin.com/in/mohamed-elmashharawi-9a83b0363)  
 📄 [My CV (PDF)](https://drive.google.com/file/d/1YQ59uxAyhb5qaR1sJdM4moxlVGcUo0Eh/view?usp=sharing)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
+---
+
